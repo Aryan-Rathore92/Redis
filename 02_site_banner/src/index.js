@@ -11,7 +11,7 @@ const BANNER_KEY = "app:banner";
 app.post("/banner", async (req, res) => {
   await redis.set(
     BANNER_KEY,
-    req.body.message || "Welcome to chai_aur_redis wesbsite!",
+    req.body.message || "Welcome to data_aur_redis wesbsite!",
   );
 
   res.json({ success: true });
