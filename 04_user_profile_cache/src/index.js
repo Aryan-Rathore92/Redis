@@ -40,7 +40,7 @@ app.delete('/user/:id/delSingleField', async(req, res)=>{
 
 app.get('/user/:id/hash', async (req, res)=>{
 
-    const user = await redis.hgetall(`user:${req.params.id}:hash`)
+    const user = await redis.hgetall(`user:${req.params.id}:hash`) // getting entire object
     res.json({ user })
 })
 
